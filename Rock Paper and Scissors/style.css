@@ -1,0 +1,107 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(3, 3, 186);
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.nav-bar{
+    background-color: rgb(1, 45, 1);
+    width: 120rem;
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 30px;
+}
+
+.score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    gap: 100px;
+    margin-top: 40px;
+}
+
+.score-numbers{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    gap: 200px;
+    margin-top: 40px;
+}
+
+#heading{
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 12rem;
+    font-size: 70px;
+}
+
+#move-left{
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 4rem;
+    font-size: 40px;
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    gap: 50px;
+}
+
+#Rock{
+    width: 150px;
+    height: 50px;
+    background-color: rgb(1, 45, 1);
+    font-size: 30px;
+    color: white;
+    border-radius: 20px;
+    border: 1px solid white;
+}
+
+#Paper{
+    width: 150px;
+    height: 50px;
+    background-color: rgb(1, 45, 1);
+    font-size: 30px;
+    color: white;
+    border-radius: 20px;
+    border: 1px solid white;
+}
+
+#Scissors{
+    width: 150px;
+    height: 50px;
+    background-color: rgb(1, 45, 1);
+    font-size: 30px;
+    color: white;
+    border-radius: 20px;
+    border: 1px solid white;
+}
+
+.result{
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
